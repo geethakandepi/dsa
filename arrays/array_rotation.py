@@ -1,5 +1,3 @@
-
-
 n = int(input("Enter size of array: "))
 arr = list(map(int, input("Enter array elements: ").split()))
 
